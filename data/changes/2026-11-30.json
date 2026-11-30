@@ -1,0 +1,43 @@
+{
+  "generated_at": "2026-11-30",
+  "headline_ko": "팔라모스 비치수구 사전등록 공개, 말레이시아 팀 등록 마감일 경과 및 고조 대회 예정 일정 종료.",
+  "headline_en": "Palamós pre-registration available; Malaysia team deadline and Gozo scheduled event dates elapsed.",
+  "changes": [
+    {
+      "tournament_id": "TRN-2026-MLT-002",
+      "change_type": "PAST",
+      "label_ko": null,
+      "label_en": null,
+      "before_ko": "접수 상태 미확인",
+      "after_ko": "예정 일정 종료",
+      "before_en": "Unknown registration status",
+      "after_en": "Scheduled dates elapsed",
+      "summary_ko": "공식 일정 종료에 따라 PAST로 전환. 실제 결과는 미확인.",
+      "summary_en": "Marked PAST based on scheduled end date; results unverified."
+    },
+    {
+      "tournament_id": "TRN-2026-MYS-WP4-001",
+      "change_type": "REGISTRATION_CLOSED",
+      "label_ko": null,
+      "label_en": null,
+      "before_ko": "팀 등록 마감 임박",
+      "after_ko": "공식 팀 등록 마감일 경과",
+      "before_en": "Closing soon",
+      "after_en": "Published team deadline elapsed",
+      "summary_ko": "공식 포스터 기준 11월 27일 마감 경과. 연장 여부 미확인.",
+      "summary_en": "Published 27 November deadline elapsed; extension unverified."
+    },
+    {
+      "tournament_id": "TRN-2027-ESP-002",
+      "change_type": "REGISTRATION_OPENED",
+      "label_ko": null,
+      "label_en": null,
+      "before_ko": "2027년 사전등록 미확인",
+      "after_ko": "2027년 팀 사전등록 양식 공개",
+      "before_en": "2027 pre-registration unverified",
+      "after_en": "2027 team pre-registration available",
+      "summary_ko": "8월 27~29일 팔라모스 대회 사전등록 및 최소 6경기 확인. 최종 접수와 비용 미발표.",
+      "summary_en": "2027 Palamós pre-registration form and minimum six games verified; final registration and pricing unannounced."
+    }
+  ]
+}
