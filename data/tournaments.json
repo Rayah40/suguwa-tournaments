@@ -720,7 +720,7 @@
       "registration_open_date": null,
       "registration_deadline": "2026-11-27",
       "registration_deadline_timezone": "Asia/Kuala_Lumpur",
-      "registration_status": "CLOSED",
+      "registration_status": "PAST",
       "entry_type": [
         "TEAM"
       ],
@@ -751,7 +751,7 @@
         "Team managers meeting 2026-12-03 16:00 MYT"
       ],
       "format_note": "WP4 (4-on-4) Masters water polo; detailed playing time, roster, shot clock and timeout rules not published in poster.",
-      "notes": null,
+      "notes": "The published tournament dates (4–6 December 2026) have elapsed; actual staging and results have not been independently verified.",
       "registration_note": "Published EOI and team entry deadlines (13 and 27 November 2026, 18:00 MYT) have passed. No extension verified; live form unavailable.",
       "registration_phase": null,
       "team_registration_status": null,
@@ -778,7 +778,7 @@
       "ko": {
         "city": "쿠알라룸푸르",
         "country": "말레이시아",
-        "notes": "말레이시아 수영연맹이 주최하는 31~45세 및 46세 이상 WP4 마스터즈 수구선수권입니다. 쿠알라룸푸르 국립수영센터에서 열립니다.",
+        "notes": "말레이시아 수영연맹이 주최하는 31~45세 및 46세 이상 WP4 마스터즈 수구선수권으로, 쿠알라룸푸르 국립수영센터에서 예정된 대회 일정(2026년 12월 4~6일)이 경과했습니다. 실제 개최 여부와 결과는 별도 확인되지 않았습니다.",
         "registration": "참가 의향 및 팀 등록 마감일(11월 13일·27일 18:00 MYT)이 경과했습니다. 연장 공지 및 실제 신청서 상태는 미확인입니다.",
         "format": "WP4(4대4) 형식. 공식 포스터는 월드 아쿠아틱스 규정 적용을 명시하지만 세부 경기시간 등은 미발표.",
         "date_note": "팀 매니저 회의 12월 3일 16:00 MYT."
