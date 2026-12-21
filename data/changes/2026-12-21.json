@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-21",
-  "headline_ko": "하와이 코나 수구대회 개최일 확정 및 RSVP 공개",
-  "headline_en": "Kona open water tournament date confirmed and RSVP published",
+  "headline_ko": "하와이 코나 수구대회 개최일 확정 및 말레이시아 대회 종료 상태 정정",
+  "headline_en": "Kona tournament date confirmed and Malaysia tournament past status corrected",
   "changes": [
     {
       "tournament_id": "TRN-2027-USA-KON-001",
@@ -14,6 +14,18 @@
       "after_en": "March 6, 2027, 9 AM local time; RSVP published",
       "summary_ko": "공식 개최일 확정. 무료 팀·개인 RSVP 양식 공개. 최종 등록 및 마감일 미확인.",
       "summary_en": "Official date confirmed. Free team and individual RSVP form published; final registration and deadline unconfirmed."
+    },
+    {
+      "tournament_id": "TRN-2026-MYS-WP4-001",
+      "change_type": "PAST",
+      "label_ko": null,
+      "label_en": null,
+      "before_ko": "접수 종료",
+      "after_ko": "대회 종료(예정 일정 경과)",
+      "before_en": "Registration closed",
+      "after_en": "Past (scheduled dates elapsed)",
+      "summary_ko": "12월 6일 예정 종료일이 경과하여 지난 대회로 분류합니다. 실제 개최 및 결과는 미확인입니다.",
+      "summary_en": "Reclassified as past because the scheduled end date of December 6 has elapsed. Actual staging and results remain unverified."
     }
   ]
 }
