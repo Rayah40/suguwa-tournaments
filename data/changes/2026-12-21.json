@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-12-21",
+  "headline_ko": "하와이 코나 수구대회 개최일 확정 및 RSVP 공개",
+  "headline_en": "Kona open water tournament date confirmed and RSVP published",
+  "changes": [
+    {
+      "tournament_id": "TRN-2027-USA-KON-001",
+      "change_type": "DATE_CHANGED",
+      "label_ko": null,
+      "label_en": null,
+      "before_ko": "2027년 3월 말~4월 초 예정, 접수 미개시",
+      "after_ko": "2027년 3월 6일 오전 9시, RSVP 공개",
+      "before_en": "Late March or early April 2027; registration not open",
+      "after_en": "March 6, 2027, 9 AM local time; RSVP published",
+      "summary_ko": "공식 개최일 확정. 무료 팀·개인 RSVP 양식 공개. 최종 등록 및 마감일 미확인.",
+      "summary_en": "Official date confirmed. Free team and individual RSVP form published; final registration and deadline unconfirmed."
+    }
+  ]
+}
