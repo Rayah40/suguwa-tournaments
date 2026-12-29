@@ -1,0 +1,103 @@
+{
+  "generated_at": "2026-12-28",
+  "headline_ko": "신규 대회 3개 추가, NSW 접수 마감 임박 및 기존 4개 대회 정보 보완",
+  "headline_en": "Three new tournaments, NSW entries closing soon, and four existing event updates",
+  "changes": [
+    {
+      "tournament_id": "TRN-2027-HUN-WAM-001",
+      "change_type": "OTHER",
+      "label_ko": null,
+      "label_en": null,
+      "before_ko": "GMS 일정만 안내",
+      "after_ko": "국내 팀 사전등록·후속 접수 절차 추가",
+      "before_en": "GMS dates only",
+      "after_en": "Korea Aquatics team steps added",
+      "summary_ko": "국내 팀 사전등록은 2026년 12월 1일 23:59 KST에 마감됐으며, 후속 참가신청은 2027년 2월 초 예정입니다. GMS 일정은 그대로입니다.",
+      "summary_en": "Korean team pre-registration closed on 1 December 2026 at 23:59 KST. The next domestic application step is planned for early February 2027; GMS dates are unchanged."
+    },
+    {
+      "tournament_id": "TRN-2027-ZAF-001",
+      "change_type": "OTHER",
+      "label_ko": null,
+      "label_en": null,
+      "before_ko": "과거 Michaelhouse 페이지 연결",
+      "after_ko": "키어즈니 칼리지 개최 공지 연결",
+      "before_en": "Older Michaelhouse page linked",
+      "after_en": "Kearsney College announcement linked",
+      "summary_ko": "공식 링크를 키어즈니 칼리지 개최 공지로 정정했습니다. 2027년 3월 31일~4월 3일 일정은 그대로입니다.",
+      "summary_en": "The organizer link now points to the Kearsney College announcement. The 31 March–3 April 2027 dates are unchanged."
+    },
+    {
+      "tournament_id": "TRN-2027-ESP-002",
+      "change_type": "OTHER",
+      "label_ko": null,
+      "label_en": null,
+      "before_ko": "참가비 미발표",
+      "after_ko": "숙박 없음 €160 / 오나·마리나 €295 (1인)",
+      "before_en": "Fees not published",
+      "after_en": "€160 without hotel / €295 with Ona or Marina, per player",
+      "summary_ko": "호텔 트리아스는 별도 견적입니다. 팀 사전등록 단계이며 최종 접수 조건은 확인되지 않았습니다.",
+      "summary_en": "Hotel Trias is by quote. The form is for team pre-registration; final acceptance and payment terms are unverified."
+    },
+    {
+      "tournament_id": "TRN-2027-AUS-NSW-001",
+      "change_type": "CLOSING_SOON",
+      "label_ko": null,
+      "label_en": null,
+      "before_ko": "접수 예정 또는 실제 접수 상태 미확인",
+      "after_ko": "팀·개인 접수 중, 마감 임박",
+      "before_en": "Upcoming / live status unconfirmed",
+      "after_en": "Team and player draft open; closing soon",
+      "summary_ko": "팀 접수 양식과 개인 드래프트 등록 링크를 직접 열어 확인했습니다. 팀 접수·납부는 1월 6일 17:00 AEDT, 팀·개인 드래프트는 1월 15일 17:00 마감입니다. 개인 드래프트의 WPNSW 등록·30세 이상 조건을 추가했습니다.",
+      "summary_en": "The team form and player-draft Register link were directly checked. Team entries and invoice payment close 6 January at 17:00 AEDT; both drafts close 15 January at 17:00. Added player-draft membership and minimum-age requirements."
+    },
+    {
+      "tournament_id": "TRN-2027-JPN-WMG-001",
+      "change_type": "OTHER",
+      "label_ko": null,
+      "label_en": null,
+      "before_ko": "모집 정원 30팀",
+      "after_ko": "모집 정원 20팀",
+      "before_en": "Capacity 30 teams",
+      "after_en": "Capacity 20 teams",
+      "summary_ko": "12월 7일자 공식 수구 경기요강에서 정원 20팀, 5월 27일 공식 연습·현장 접수, 참가 규모에 따른 경기일수 조정 가능성을 확인했습니다. 일반 접수 마감은 2027년 2월 28일 JST입니다.",
+      "summary_en": "The 7 December sport regulations specify 20 teams, official practice/check-in on 27 May, and possible shortening of the competition depending on entries. General entries close 28 February 2027 JST."
+    },
+    {
+      "tournament_id": "TRN-2027-CAN-ABO-001",
+      "change_type": "NEW",
+      "label_ko": null,
+      "label_en": null,
+      "before_ko": null,
+      "after_ko": null,
+      "before_en": null,
+      "after_en": null,
+      "summary_ko": "캐나다 캘거리 3월 18~21일. 남녀 마스터즈 30+/60+ 팀, 1월 29일 팀 접수·납부 마감, 팀당 CAD 950. 캐나다·미국 팀 공식 초청.",
+      "summary_en": "Calgary, Canada, 18–21 March. Men’s/women’s Masters 30+/60+, team entry and payment deadline 29 January, CAD 950 per team. Canadian and US teams invited."
+    },
+    {
+      "tournament_id": "TRN-2027-CAN-IGLA-001",
+      "change_type": "NEW",
+      "label_ko": null,
+      "label_en": null,
+      "before_ko": null,
+      "after_ko": null,
+      "before_en": null,
+      "after_en": null,
+      "summary_ko": "캐나다 몬트리올 7월 31일~8월 6일 수구 경기. 레크리에이션 B부문 및 무소속 개인 팀 배정을 공식 확인. 접수일 미발표.",
+      "summary_en": "Montreal, Canada, water polo 31 July–6 August. Recreational B division and team placement for solo participants confirmed. Registration dates unpublished."
+    },
+    {
+      "tournament_id": "TRN-2027-AUS-AMG-001",
+      "change_type": "NEW",
+      "label_ko": null,
+      "label_en": null,
+      "before_ko": null,
+      "after_ko": null,
+      "before_en": null,
+      "after_en": null,
+      "summary_ko": "호주 센트럴코스트 수구 종목 확정. 종합대회 11월 13~20일, 접수 2월 23일 개시 예정. 수구 세부 경기일·장소·자격은 미발표.",
+      "summary_en": "Water polo confirmed for Central Coast, Australia. Overall Games 13–20 November; registration opens 23 February. Sport-specific dates, venue and requirements pending."
+    }
+  ]
+}
